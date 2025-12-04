@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+#output {
+  margin-top: 20px;
+  font-size: 20px;
+  color: darkblue;
+}

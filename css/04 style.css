@@ -1,0 +1,7 @@
+#box {
+  width: 150px;
+  height: 150px;
+  background-color: lightblue;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
